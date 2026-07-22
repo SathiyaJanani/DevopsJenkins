@@ -1,0 +1,10 @@
+// Every Java program must be enclosed inside a class matching the filename.
+public class Main {
+    
+    // The main method is the required entry point for any Java application.
+    public static void main(String[] args) {
+        
+        // System.out.println prints a line of text to the screen.
+        System.out.println("Hello, World!");
+    }
+}
